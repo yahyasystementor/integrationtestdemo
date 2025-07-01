@@ -25,6 +25,16 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+	filter {
+		includeTestsMatching("*UnitTest")
+	}
 }
 
-
+tasks.register('IntegrationTest', Test) {
+	group = 'verification'
+	description = 'Runs the integration tests.'
+	useJUnitPlatform()
+	filter {
+		includeTestsMatching("IntegrationTest")
+	}
+}
