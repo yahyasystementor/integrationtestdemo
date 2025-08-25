@@ -14,4 +14,28 @@ public class UnitTest {
         String hello = "Hello World";
         assertEquals("Hello World", hello);
     }
+
+
+
+
+    @Test
+    public void add_should_return_a_plus_b(){
+        Calculator calculator = new Calculator();
+        int results = calculator.add(2,2);
+        assertEquals(results,4);
+    }
+
+
+
+
+
+    @Test
+    public void add_should_return_a_minus_b(){
+        Calculator calculator = new Calculator();
+        int results = calculator.add(2,2);
+        assertEquals(results,0);
+    }
+
+
+
 }

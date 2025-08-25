@@ -27,6 +27,7 @@ tasks.named('test') {
 	useJUnitPlatform()
 	filter {
 		includeTestsMatching("*UnitTest")
+		includeTestsMatching("*Test")
 	}
 }
 
@@ -40,5 +41,11 @@ tasks.register('integrationTest', Test) {
 	testLogging {
 		events 'passed','failed','skipped'
 	}
+}
 
+
+tasks.register("hello") {
+	group = "verification"
+	description = "Return a simple hello"
+	println("Hello from gradle")
 }
