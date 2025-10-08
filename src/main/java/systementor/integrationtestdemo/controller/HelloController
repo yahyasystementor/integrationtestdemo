@@ -1,0 +1,13 @@
+
+@RestController
+public class HelloController{
+
+
+
+@GetMapping("/hello"){
+public String returnHello(){
+  return "Hello"
+}
+
+}
+}
